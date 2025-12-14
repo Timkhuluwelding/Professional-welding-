@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tim Khulu Welding & Construction</title>
+  <meta name="description" content="Tim Khulu Welding & Construction – Professional welding, metal fabrication and construction services.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.svg">
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="container nav-inner">
+      <h2 class="brand">Tim Khulu Welding</h2>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>Professional Welding & Construction</h1>
+        <p class="subtitle">Strong • Reliable • Affordable</p>
+        <div class="hero-ctas">
+          <button class="btn primary" onclick="whatsapp()">Get a Quote</button>
+          <a class="btn outline" href="#contact">Contact Us</a>
+        </div>
+      </div>
+      <img src="images/hero.svg" alt="Welding illustration" class="hero-img">
+    </div>
+  </header>
+
+  <main>
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p class="lead">We provide a wide range of welding and metal fabrication services for residential, commercial and industrial clients.</p>
+        <div class="cards">
+          <article class="card">
+            <img src="images/service-fabrication.svg" alt="Metal fabrication illustration">
+            <h3>Metal Fabrication</h3>
+            <p>Custom fabrication for gates, railings, structures and staircases.</p>
+          </article>
+          <article class="card">
+            <img src="images/service-welding.svg" alt="Welding services illustration">
+            <h3>Welding Repairs</h3>
+            <p>On-site and workshop welding repairs using MIG, TIG and stick welding.</p>
+          </article>
+          <article class="card">
+            <img src="images/service-install.svg" alt="Installation illustration">
+            <h3>Installation</h3>
+            <p>Installation of fabricated items and structural assemblies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container">
+        <h2>About Us</h2>
+        <p>Tim Khulu Welding & Construction is a locally owned company with years of experience delivering durable, high-quality workmanship. We pride ourselves on punctuality, safety and excellent customer service.</p>
+        <ul class="features">
+          <li>Experienced Welders</li>
+          <li>Quality Materials</li>
+          <li>Competitive Pricing</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Send us a message or reach out directly on WhatsApp.</p>
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form">
+            <label for="name">Name</label>
+            <input id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Send Message</button>
+              <button type="button" class="btn outline" onclick="whatsapp()">WhatsApp</button>
+            </div>
+          </form>
+
+          <div class="contact-info">
+            <h3>Get in touch</h3>
+            <p><strong>Phone:</strong> +27 81 000 0000</p>
+            <p><strong>Email:</strong> info@timkhuluwelding.co.za</p>
+            <p><strong>Location:</strong> Pretoria, South Africa</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Tim Khulu Welding & Construction — All rights reserved.</p>
+      <p class="footer-credit">Designed by Tim Khulu Welding</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
